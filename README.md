@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Hadi 👋
 
-<!--
-**hadihamedian/hadihamedian** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior .NET Developer with 10 years of experience building distributed systems, microservices, and AI-integrated backends. I specialize in Clean Architecture, DDD, CQRS, and event-driven design — and I'm currently focused on the intersection of .NET and AI (Semantic Kernel, vector databases).
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Tech Stack
+
+**Backend:** .NET 10 · ASP.NET Core · C# · Entity Framework Core  
+**Architecture:** Clean Architecture · DDD · CQRS · Microservices  
+**Messaging:** MassTransit · RabbitMQ  
+**AI/ML:** Semantic Kernel · OpenAI · Qdrant  
+**Infrastructure:** Docker · .NET Aspire · PostgreSQL · Redis · Azure  
+**Observability:** OpenTelemetry · Aspire Dashboard  
+
+---
+
+## 📌 Featured Projects
+
+### [distributed-microservice-aspire](https://github.com/hadihamedian/distributed-microservice-aspire)
+Production-style e-commerce backend with 3 microservices orchestrated via .NET Aspire. Covers event-driven communication (MassTransit + RabbitMQ), Anti-Corruption Layer pattern, and AI-powered recommendations via Semantic Kernel.  
+`MassTransit` `RabbitMQ` `.NET Aspire` `Semantic Kernel` `Clean Architecture` `CQRS`
+
+### [ai-smart-assistant-dotnet](https://github.com/hadihamedian/ai-smart-assistant-dotnet)
+RAG-based Document Q&A system. Upload documents, ask questions, get AI-powered answers grounded in your content. Built with Semantic Kernel, Qdrant vector database, and supports both OpenAI and local Ollama models.  
+`Semantic Kernel` `Qdrant` `RAG` `OpenAI` `Ollama` `Clean Architecture`
+
+### [generate_short_URL](https://github.com/hadihamedian/generate_short_URL)
+High-performance URL shortener with Redis caching, Clean Architecture, and CI/CD pipeline.  
+`Redis` `ASP.NET Core` `Clean Architecture` `Docker`
+
+---
+
+## 📫 Get in touch
+
+- 🌐 [hadihamedian.sbs](https://hadihamedian.sbs)
+- 💼 [LinkedIn](https://www.linkedin.com/in/hadihamedian)
+- 📧 Open to remote opportunities — Europe · UAE · Canada
