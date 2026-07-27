@@ -25,17 +25,16 @@ Hybrid, local-first AI career assistant — deterministic ATS resume analysis, A
 ### [distributed-microservice-aspire](https://github.com/hadihamedian/distributed-microservice-aspire)
 Production-style e-commerce backend with 3 microservices orchestrated via .NET Aspire. Covers event-driven communication (MassTransit + RabbitMQ), Anti-Corruption Layer pattern, and AI-powered recommendations via Semantic Kernel.  
 `MassTransit` `RabbitMQ` `.NET Aspire` `Semantic Kernel` `Clean Architecture` `CQRS`
-[Ask DeepWiki](https://deepwiki.com/hadihamedian/distributed-microservice-aspire)
+📖 [Ask DeepWiki](https://deepwiki.com/hadihamedian/distributed-microservice-aspire)
 
 ### [ai-smart-assistant-dotnet](https://github.com/hadihamedian/ai-smart-assistant-dotnet)
 RAG-based Document Q&A system. Upload documents, ask questions, get AI-powered answers grounded in your content. Built with Semantic Kernel, Qdrant vector database, and supports both OpenAI and local Ollama models.  
 `Semantic Kernel` `Qdrant` `RAG` `OpenAI` `Ollama` `Clean Architecture`
-[Ask DeepWiki](https://deepwiki.com/hadihamedian/ai-smart-assistant-dotnet)
+📖 [Ask DeepWiki](https://deepwiki.com/hadihamedian/ai-smart-assistant-dotnet)
 
 ### [generate_short_URL](https://github.com/hadihamedian/generate_short_URL)
 High-performance URL shortener with Redis caching, Clean Architecture, and CI/CD pipeline.  
 `Redis` `ASP.NET Core` `Clean Architecture` `Docker`
-[Ask DeepWiki](https://deepwiki.com/hadihamedian/JobHunter.AI)
 
 ---
 
