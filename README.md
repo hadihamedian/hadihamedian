@@ -42,4 +42,4 @@ High-performance URL shortener with Redis caching, Clean Architecture, and CI/CD
 
 - 🌐 [hadihamedian.github.io](https://hadihamedian.github.io)
 - 💼 [LinkedIn](https://www.linkedin.com/in/hadihamedian)
-- 📧 Open to remote opportunities — Europe · UAE · Canada
+- 📧 📧 Open to remote backend opportunities — USA · Europe · UAE
