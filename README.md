@@ -40,6 +40,6 @@ High-performance URL shortener with Redis caching, Clean Architecture, and CI/CD
 
 ## 📫 Get in touch
 
-- 🌐 [hadihamedian.sbs](https://hadihamedian.github.io)
+- 🌐 [hadihamedian.github.io](https://hadihamedian.github.io)
 - 💼 [LinkedIn](https://www.linkedin.com/in/hadihamedian)
 - 📧 Open to remote opportunities — Europe · UAE · Canada
